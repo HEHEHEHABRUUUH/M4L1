@@ -1,0 +1,11 @@
+-- database: c:\Users\user\Downloads\movie.db
+
+SELECT * FROM directors;
+
+SELECT  title, release_date
+FROM movies
+WHERE release_date > '2016'
+
+SELECT * FROM movies
+WHERE budget > 30000000 AND director_id = 5417
+
